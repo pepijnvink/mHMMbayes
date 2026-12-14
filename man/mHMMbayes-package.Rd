@@ -21,6 +21,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Emmeke Aarts \email{e.aarts@uu.nl}
   \item Sebastian Mildiner Moraga
 }
 

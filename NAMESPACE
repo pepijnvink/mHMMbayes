@@ -28,18 +28,22 @@ export(vit_mHMM)
 importFrom(MCMCpack,rwish)
 importFrom(Rcpp,sourceCpp)
 importFrom(Rdpack,reprompt)
-importFrom(mvtnorm,dmvnorm)
-importFrom(mvtnorm,dmvt)
-importFrom(mvtnorm,rmvnorm)
-importFrom(mvtnorm,rmvt)
-importFrom(stats,dnorm)
-importFrom(stats,dpois)
-importFrom(stats,median)
-importFrom(stats,na.omit)
-importFrom(stats,optim)
-importFrom(stats,quantile)
-importFrom(stats,rgamma)
-importFrom(stats,rnorm)
-importFrom(stats,rpois)
-importFrom(stats,runif)
+importFrom(mvtnorm,
+  dmvnorm,
+  dmvt,
+  rmvnorm,
+  rmvt
+)
+importFrom(stats,
+  dnorm,
+  dpois,
+  median,
+  na.omit,
+  optim,
+  quantile,
+  rgamma,
+  rnorm,
+  rpois,
+  runif
+)
 useDynLib(mHMMbayes, .registration = TRUE)

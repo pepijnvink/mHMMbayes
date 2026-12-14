@@ -140,7 +140,7 @@ applicable in case of categorical and count observations.}
 
 \item{relabel_burnin}{First number of iterations to ignore for the training iterations of the relabeling algorithm.}
 
-\item{relabel_group}{Logical indicating whether subject-level pivots should be relabeled such that they align most with the group-level model.}
+\item{relabel_group}{Logical indicating whether subject-level pivots should be relabeled such that they align most with the group-level model. Available for continuous and categorical observations.}
 
 \item{relabel_group_iter}{Numeric vector specifying at which iteration pivots are aligned with the group-level. If NULL, performs alignment when subject-level relabeling starts.}
 }
@@ -362,8 +362,8 @@ an overview of the used estimation algorithms. It uses the Pivotal Reordering Al
 Compared to \code{\link{mHMM_relabel_pra}}, the relabeling algorithm is also implemented for
 categorical observations. States are then aligned on the emission probabilities, with the
 dependent variables concatenated over the columns. Relabeling of the subject level pivots
-towards the group level (\code{relabel_group}) remains available for continuous observations
-only.
+towards the group level (\code{relabel_group}) is also implemented for categorical
+observations.
 }
 \details{
 Covariates specified in \code{xx} can either be dichotomous or continuous
